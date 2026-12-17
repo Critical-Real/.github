@@ -1,1 +1,1 @@
-![Critical Real logo](cranilogo.gif)
+![Critical Real logo](cranilogo.GIF)
